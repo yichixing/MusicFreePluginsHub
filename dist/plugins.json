@@ -52,11 +52,6 @@
       "version": "0.0.1"
     },
     {
-      "name": "bilibili",
-      "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/bilibili/index.js",
-      "version": "0.2.3"
-    },
-    {
       "name": "WebDAV",
       "url": "https://gitee.com/maotoumao/MusicFreePlugins/raw/v0.1/dist/webdav/index.js",
       "version": "0.0.2"
@@ -94,11 +89,6 @@
     {
       "name": "小蜗音乐",
       "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/xiaowo.js",
-      "version": "0.0.4"
-    },
-    {
-      "name": "小秋音乐",
-      "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/xiaoqiu.js",
       "version": "0.0.4"
     },
     {
